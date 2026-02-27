@@ -1,0 +1,9 @@
+option ClientOutput = "../src/shared/network/client_network.luau"
+option ServerOutput = "../src/shared/network/server_network.luau"
+option TypesOutput = "../src/shared/network/network_types.luau"
+option PromiseLibrary = "ReplicatedStorage.Packages['typed-promise']"
+option Casing = Snake
+
+
+import "server.blink" as server
+import "client.blink" as client

@@ -1,0 +1,6 @@
+event charm_sync {
+    From: Server,
+    Call: SingleSync,
+    Type: Reliable,
+    Data: unknown
+}

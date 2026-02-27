@@ -1,0 +1,6 @@
+event request_state {
+    From: Client,
+    Call: SingleSync,
+    Type: Reliable,
+    Data: unknown
+}
