@@ -1,22 +1,36 @@
 # Quartz
 
+Quartz utilizes the new type solver, making it highly type safe. Additionally, its built around Lyra and Charm, using Charm Sync to sync to the client.
+
+---
+
 ## Tooling
 
-For tooling, Quartz uses rokit the toolchain manager. The tools used are listed below
+Quartz uses **rokit** as the toolchain manager.
 
-Blink https://devforum.roblox.com/t/blink-an-idl-compiler-written-in-luau-for-roblox-buffer-networking-0185/2959671/21?page=2
+The tools used are listed below:
 
-wally-package-types https://github.com/JohnnyMorganz/wally-package-types
+- **Blink**  
+  https://devforum.roblox.com/t/blink-an-idl-compiler-written-in-luau-for-roblox-buffer-networking-0185/2959671/21?page=2
 
-rojo https://github.com/rojo-rbx/rojo
+- **wally-package-types**  
+  https://github.com/JohnnyMorganz/wally-package-types
 
-and wally https://wally.run/
+- **rojo**  
+  https://github.com/rojo-rbx/rojo
+
+- **wally**  
+  https://wally.run/
+
+---
 
 ## Packages
 
-the package are as follow
+The packages are as follows:
 
+### Dependencies
 
+```toml
 [dependencies]
 Charm = "littensy/charm@^0.11.0-rc.3"
 CharmSync = "littensy/charm-sync@^0.4.0-rc.4"
@@ -29,12 +43,12 @@ Signal = "data-oriented-house/lemonsignal@1.11.0"
 Ripple = "littensy/ripple@0.10.0" 
 Lyra = "paradoxum-games/lyra@0.6.0"
 guard = "red-blox/guard@1.0.1"
-
 [server-dependencies]
 ProfileStore = "lm-loleris/profilestore@1.0.3"
 
 [dev-dependencies]
 UILabs = "pepeeltoro41/ui-labs@2.4.2"
+```
 
 ## Getting Started
 
